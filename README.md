@@ -9,6 +9,6 @@ int WINAPI wWinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPWSTR lpCmdLi
     DEVELOPER_PROFILE me = {
         L"Hollow",
         L"-",
-        { L"Cyber Security Student" }
+        { L"script kiddie" }
     };
 }
